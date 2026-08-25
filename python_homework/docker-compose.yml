@@ -10,7 +10,7 @@ services:
       - "2181:2181"
 
   kafka:
-    image: bitnami/kafka:3
+    image: soldevelo/kafka:3.9
     depends_on:
       - zookeeper
     environment:
